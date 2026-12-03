@@ -1,6 +1,6 @@
 # Paper desk status (PAPER ONLY)
 
-Updated: 2026-12-02 05:18:58 ART | source: binance | last closed 1m bar: 2026-12-02 05:17:00 ART | gap before run: 1290 min
+Updated: 2026-12-03 07:24:08 ART | source: binance | last closed 1m bar: 2026-12-03 07:22:00 ART | gap before run: 1565 min
 
 | strategy | equity $ | realized $ | closed | wins | open |
 |---|---|---|---|---|---|

@@ -1,17 +1,17 @@
 {
- "updated_art": "2026-12-12 22:04:20 ART",
+ "updated_art": "2026-12-13 11:22:55 ART",
  "last_run": {
-  "run_art": "2026-12-12 22:04:08 ART",
+  "run_art": "2026-12-13 11:22:46 ART",
   "source": "binance",
-  "minutes_replayed": 3000,
-  "bars": 16485,
-  "gap_min_before_run": 967,
+  "minutes_replayed": 798,
+  "bars": 11172,
+  "gap_min_before_run": 798,
   "skipped_min": 0,
   "new_trades": 0,
-  "last_bar_art": "2026-12-12 22:03:00 ART",
-  "secs": 12.2,
+  "last_bar_art": "2026-12-13 11:21:00 ART",
+  "secs": 8.8,
   "errors": 0,
-  "gha_run": "49049061895"
+  "gha_run": "49121013324"
  },
  "symbols": [
   "BTCUSDT",

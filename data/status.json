@@ -1,17 +1,17 @@
 {
- "updated_art": "2026-12-13 11:22:55 ART",
+ "updated_art": "2026-12-14 02:14:52 ART",
  "last_run": {
-  "run_art": "2026-12-13 11:22:46 ART",
+  "run_art": "2026-12-14 02:14:41 ART",
   "source": "binance",
-  "minutes_replayed": 798,
-  "bars": 11172,
-  "gap_min_before_run": 798,
+  "minutes_replayed": 3000,
+  "bars": 20234,
+  "gap_min_before_run": 892,
   "skipped_min": 0,
   "new_trades": 0,
-  "last_bar_art": "2026-12-13 11:21:00 ART",
-  "secs": 8.8,
+  "last_bar_art": "2026-12-14 02:13:00 ART",
+  "secs": 10.7,
   "errors": 0,
-  "gha_run": "49121013324"
+  "gha_run": "49217891639"
  },
  "symbols": [
   "BTCUSDT",
@@ -20,14 +20,14 @@
   "TRXUSDT",
   "ZECUSDT",
   "XRPUSDT",
-  "UUSDT",
+  "BNBUSDT",
   "EDENUSDT",
   "HYPEUSDT",
-  "BNBUSDT",
-  "ENAUSDT",
-  "NEARUSDT",
-  "LTCUSDT",
-  "KITEUSDT"
+  "INITUSDT",
+  "NVDABUSDT",
+  "ATUSDT",
+  "DOGEUSDT",
+  "NEARUSDT"
  ],
  "strategies": {
   "breakout": {

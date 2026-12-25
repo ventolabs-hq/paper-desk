@@ -1,17 +1,17 @@
 {
- "updated_art": "2026-12-24 22:55:45 ART",
+ "updated_art": "2026-12-25 05:42:28 ART",
  "last_run": {
-  "run_art": "2026-12-24 22:55:36 ART",
+  "run_art": "2026-12-25 05:42:23 ART",
   "source": "binance",
-  "minutes_replayed": 1658,
-  "bars": 4947,
-  "gap_min_before_run": 253,
+  "minutes_replayed": 407,
+  "bars": 5698,
+  "gap_min_before_run": 407,
   "skipped_min": 0,
-  "new_trades": 0,
-  "last_bar_art": "2026-12-24 22:54:00 ART",
-  "secs": 9.2,
+  "new_trades": 1,
+  "last_bar_art": "2026-12-25 05:41:00 ART",
+  "secs": 5.8,
   "errors": 0,
-  "gha_run": "51705307306"
+  "gha_run": "51757091246"
  },
  "symbols": [
   "BTCUSDT",
@@ -71,12 +71,20 @@
    "open_positions": {}
   },
   "eth_ema50_100_4h": {
-   "equity": 100.0,
-   "cash": 100.0,
+   "equity": 100.3262,
+   "cash": 74.975,
    "realized": 0.0,
    "closed_trades": 0,
    "wins": 0,
-   "open_positions": {}
+   "open_positions": {
+    "ETHUSDT": {
+     "qty": 0.01596645766573582,
+     "entry": 1565.7825,
+     "stop": 1456.4278571428572,
+     "tp": null,
+     "last": 1587.78
+    }
+   }
   },
   "sol_donchian110_10_4h": {
    "equity": 100.0,

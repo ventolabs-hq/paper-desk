@@ -1,17 +1,17 @@
 {
- "updated_art": "2026-12-26 11:27:25 ART",
+ "updated_art": "2026-12-26 16:01:45 ART",
  "last_run": {
-  "run_art": "2026-12-26 11:27:16 ART",
+  "run_art": "2026-12-26 16:01:36 ART",
   "source": "binance",
-  "minutes_replayed": 409,
-  "bars": 5726,
-  "gap_min_before_run": 409,
+  "minutes_replayed": 274,
+  "bars": 3836,
+  "gap_min_before_run": 274,
   "skipped_min": 0,
   "new_trades": 0,
-  "last_bar_art": "2026-12-26 11:26:00 ART",
-  "secs": 9.1,
+  "last_bar_art": "2026-12-26 16:00:00 ART",
+  "secs": 9.2,
   "errors": 0,
-  "gha_run": "51961089629"
+  "gha_run": "51993884320"
  },
  "symbols": [
   "BTCUSDT",
@@ -71,7 +71,7 @@
    "open_positions": {}
   },
   "eth_ema50_100_4h": {
-   "equity": 100.1477,
+   "equity": 100.2269,
    "cash": 74.975,
    "realized": 0.0,
    "closed_trades": 0,
@@ -82,7 +82,7 @@
      "entry": 1565.7825,
      "stop": 1456.4278571428572,
      "tp": null,
-     "last": 1576.6
+     "last": 1581.56
     }
    }
   },

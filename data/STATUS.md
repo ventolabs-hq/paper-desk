@@ -1,6 +1,6 @@
 # Paper desk status (PAPER ONLY)
 
-Updated: 2026-12-25 18:17:12 ART | source: binance | last closed 1m bar: 2026-12-25 18:16:00 ART | gap before run: 316 min
+Updated: 2026-12-25 22:22:39 ART | source: binance | last closed 1m bar: 2026-12-25 22:21:00 ART | gap before run: 245 min
 
 | strategy | equity $ | realized $ | closed | wins | open |
 |---|---|---|---|---|---|
@@ -9,7 +9,7 @@ Updated: 2026-12-25 18:17:12 ART | source: binance | last closed 1m bar: 2026-12
 | momentum (killed 2026-11-05) | 92.54 | -7.46 | 53 | 13 | - |
 | rsi_meanrev (killed 2026-11-05) | 87.48 | -12.52 | 180 | 54 | - |
 | volume_spike (killed 2026-11-03) | 90.11 | -9.89 | 97 | 30 | - |
-| eth_ema50_100_4h | 100.13 | +0.00 | 0 | 0 | ETHUSDT |
+| eth_ema50_100_4h | 100.37 | +0.00 | 0 | 0 | ETHUSDT |
 | sol_donchian110_10_4h | 100.00 | +0.00 | 0 | 0 | - |
 
 Each book starts with $100 virtual. Fees 0.1%, slippage 0.05%, long-only, max 25% per position. Not financial advice.

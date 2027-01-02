@@ -1,17 +1,17 @@
 {
- "updated_art": "2027-01-01 17:33:59 ART",
+ "updated_art": "2027-01-01 22:38:23 ART",
  "last_run": {
-  "run_art": "2027-01-01 17:33:50 ART",
+  "run_art": "2027-01-01 22:38:10 ART",
   "source": "binance",
-  "minutes_replayed": 471,
-  "bars": 6594,
-  "gap_min_before_run": 471,
+  "minutes_replayed": 3000,
+  "bars": 10918,
+  "gap_min_before_run": 305,
   "skipped_min": 0,
   "new_trades": 0,
-  "last_bar_art": "2027-01-01 17:32:00 ART",
-  "secs": 8.3,
+  "last_bar_art": "2027-01-01 22:37:00 ART",
+  "secs": 12.5,
   "errors": 0,
-  "gha_run": "53195792482"
+  "gha_run": "53230582569"
  },
  "symbols": [
   "BTCUSDT",
@@ -19,15 +19,15 @@
   "SOLUSDT",
   "TRXUSDT",
   "ZECUSDT",
-  "XRPUSDT",
-  "HYPEUSDT",
   "NEARUSDT",
+  "XRPUSDT",
   "BNBUSDT",
   "STRKUSDT",
-  "HOMEUSDT",
+  "HYPEUSDT",
   "ENAUSDT",
-  "UUSDT",
-  "NVDABUSDT"
+  "PEPEUSDT",
+  "DOGEUSDT",
+  "BANANAUSDT"
  ],
  "strategies": {
   "breakout": {
@@ -71,7 +71,7 @@
    "open_positions": {}
   },
   "eth_ema50_100_4h": {
-   "equity": 100.646,
+   "equity": 99.7181,
    "cash": 74.975,
    "realized": 0.0,
    "closed_trades": 0,
@@ -82,7 +82,7 @@
      "entry": 1565.7825,
      "stop": 1456.4278571428572,
      "tp": null,
-     "last": 1607.81
+     "last": 1549.69
     }
    }
   },
